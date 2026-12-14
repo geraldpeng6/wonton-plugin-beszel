@@ -34,7 +34,7 @@ services:
   # key 和 register 共用 provision.sh。curlimages/curl（curl 许可证）只为这里有 sh 和 curl：
   # hub 和 agent 都是 scratch 镜像，脚本没处放。
   key:
-    image: curlimages/curl:8.23.0@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+    image: curlimages/curl:8.24.0@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c
     entrypoint: ["sh", "/provision.sh", "keys"]
     # curl 镜像默认以 uid 10001 运行，要写 agent 的授权文件。
     user: "0:0"
@@ -55,7 +55,7 @@ services:
   # 一次性服务：agent 连上以后才有这台服务器的记录，装完打开就看到它（固定的系统 id，host 是套接字路径）。
   # 已登记的系统和它的历史不动，数据被删掉时才重建。
   register:
-    image: curlimages/curl:8.23.0@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+    image: curlimages/curl:8.24.0@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c
     entrypoint: ["sh", "/provision.sh", "register"]
     user: "0:0"
     environment:
