@@ -3,7 +3,7 @@
 services:
   hub:
     # 上游官方镜像（MIT），按 amd64/arm64 清单列表摘要固定。
-    image: henrygd/beszel:0.21.1@sha256:8514a69d9bbbcb74f371a3205561ee231fc0289739cea64e8131f341d695b770
+    image: henrygd/beszel:0.22.0@sha256:656c76dd6673ad5ae6455b1eb467f681145822bcaa9269bf7c6841e6241a9fe4
     environment:
       # 通知和页面里的链接用它，语义是插件的公开地址。
       APP_URL: ${WONTON_APP_URL}
